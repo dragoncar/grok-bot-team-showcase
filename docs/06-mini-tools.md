@@ -14,3 +14,10 @@ Offline, single-file web widgets built as companions for short videos and as uti
 | ![ranking](../images/minitool-ranking.png) | ![index](../images/minitool-index.png) |
 
 Notes on how they were built: each tool has a build script, tickets that describe the change, and acceptance screenshots; the index tool has a documented procedure for adding a new tool (drop an HTML file, add one JSON entry, run the build).
+
+## Unreleased feasibility sample
+
+A browser-side prototype that turns one photo into a short “journey” video (canvas + `MediaRecorder`, 540×960, 7.6 s). It was a container test, not a shipped product, and is still unreleased. The sample photo is a third-party stock picture; the owner cleared this still for publication.
+
+![Photo-journey keyframes](../images/minitool-photo-journey-keyframes.png)
+

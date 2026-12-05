@@ -1,0 +1,380 @@
+{
+ "games": {
+  "A": {
+   "expected_front": 1.0909090909090908,
+   "expected_back": 0.0625,
+   "expected_total": 1.1534090909090908,
+   "sd_front": 0.8678128678198537,
+   "sd_back": 0.24206145913796356,
+   "sd_total": 0.9009400221733515,
+   "methods": {
+    "random": {
+     "N": 15,
+     "sum_front": 18,
+     "sum_back": 0,
+     "mean_front": 1.2,
+     "mean_back": 0.0,
+     "mean_total": 1.2,
+     "p_front": 0.6553334987237991,
+     "p_back": 1.0,
+     "p_total": 0.8859268268381496,
+     "cost": 30,
+     "prize_won": 0,
+     "tickets_with_prize": 0,
+     "prize_by_tier": {},
+     "ci95_halfwidth_null": 0.4559385583697264,
+     "p_total_holm_16_tests": 1.0
+    },
+    "hot": {
+     "N": 15,
+     "sum_front": 16,
+     "sum_back": 1,
+     "mean_front": 1.0666666666666667,
+     "mean_back": 0.06666666666666667,
+     "mean_total": 1.1333333333333333,
+     "p_front": 1.0,
+     "p_back": 1.0,
+     "p_total": 1.0,
+     "cost": 30,
+     "prize_won": 5,
+     "tickets_with_prize": 1,
+     "prize_by_tier": {
+      "6": 1
+     },
+     "ci95_halfwidth_null": 0.4559385583697264,
+     "p_total_holm_16_tests": 1.0
+    },
+    "cold": {
+     "N": 15,
+     "sum_front": 23,
+     "sum_back": 1,
+     "mean_front": 1.5333333333333334,
+     "mean_back": 0.06666666666666667,
+     "mean_total": 1.6,
+     "p_front": 0.05351018655831351,
+     "p_back": 1.0,
+     "p_total": 0.062277642038751066,
+     "cost": 30,
+     "prize_won": 5,
+     "tickets_with_prize": 1,
+     "prize_by_tier": {
+      "6": 1
+     },
+     "ci95_halfwidth_null": 0.4559385583697264,
+     "p_total_holm_16_tests": 0.934164630581266
+    },
+    "chart": {
+     "N": 15,
+     "sum_front": 18,
+     "sum_back": 1,
+     "mean_front": 1.2,
+     "mean_back": 0.06666666666666667,
+     "mean_total": 1.2666666666666666,
+     "p_front": 0.6553334987237991,
+     "p_back": 1.0,
+     "p_total": 0.6668821600567747,
+     "cost": 30,
+     "prize_won": 5,
+     "tickets_with_prize": 1,
+     "prize_by_tier": {
+      "6": 1
+     },
+     "ci95_halfwidth_null": 0.4559385583697264,
+     "p_total_holm_16_tests": 1.0
+    },
+    "markov": {
+     "N": 15,
+     "sum_front": 15,
+     "sum_back": 1,
+     "mean_front": 1.0,
+     "mean_back": 0.06666666666666667,
+     "mean_total": 1.0666666666666667,
+     "p_front": 0.7669997574378887,
+     "p_back": 1.0,
+     "p_total": 0.77572843131679,
+     "cost": 30,
+     "prize_won": 5,
+     "tickets_with_prize": 1,
+     "prize_by_tier": {
+      "6": 1
+     },
+     "ci95_halfwidth_null": 0.4559385583697264,
+     "p_total_holm_16_tests": 1.0
+    },
+    "bayes": {
+     "N": 15,
+     "sum_front": 17,
+     "sum_back": 1,
+     "mean_front": 1.1333333333333333,
+     "mean_back": 0.06666666666666667,
+     "mean_total": 1.2,
+     "p_front": 0.8817283139429095,
+     "p_back": 1.0,
+     "p_total": 0.8859268268381496,
+     "cost": 30,
+     "prize_won": 5,
+     "tickets_with_prize": 1,
+     "prize_by_tier": {
+      "6": 1
+     },
+     "ci95_halfwidth_null": 0.4559385583697264,
+     "p_total_holm_16_tests": 1.0
+    },
+    "ml": {
+     "N": 15,
+     "sum_front": 15,
+     "sum_back": 1,
+     "mean_front": 1.0,
+     "mean_back": 0.06666666666666667,
+     "mean_total": 1.0666666666666667,
+     "p_front": 0.7669997574378887,
+     "p_back": 1.0,
+     "p_total": 0.77572843131679,
+     "cost": 30,
+     "prize_won": 5,
+     "tickets_with_prize": 1,
+     "prize_by_tier": {
+      "6": 1
+     },
+     "ci95_halfwidth_null": 0.4559385583697264,
+     "p_total_holm_16_tests": 1.0
+    },
+    "vote7": {
+     "N": 14,
+     "sum_front": 16,
+     "sum_back": 0,
+     "mean_front": 1.1428571428571428,
+     "mean_back": 0.0,
+     "mean_total": 1.1428571428571428,
+     "p_front": 0.877501578170736,
+     "p_back": 0.9999999999999999,
+     "p_total": 1.0,
+     "cost": 28,
+     "prize_won": 0,
+     "tickets_with_prize": 0,
+     "prize_by_tier": {},
+     "ci95_halfwidth_null": 0.4719412444607279,
+     "p_total_holm_16_tests": 1.0
+    }
+   },
+   "expected_fixed_prize_per_ticket": {
+    "low_table": 0.4863104342126172,
+    "high_table": 0.4863104342126172,
+    "cost": 2
+   },
+   "monte_carlo_max_statistic": {
+    "K": 200000,
+    "z_obs": {
+     "random": 0.2,
+     "hot": -0.086,
+     "cold": 1.92,
+     "chart": 0.487,
+     "markov": -0.373,
+     "bayes": 0.2,
+     "ml": -0.373,
+     "vote7": -0.044
+    },
+    "best_method": "cold",
+    "p_best_method_beats_chance": 0.25162,
+    "p_worst_method_below_chance": 0.96347
+   }
+  },
+  "B": {
+   "expected_front": 0.7142857142857143,
+   "expected_back": 0.3333333333333333,
+   "expected_total": 1.0476190476190477,
+   "sd_front": 0.7349939363250378,
+   "sd_back": 0.502518907629606,
+   "sd_total": 0.8903602298844139,
+   "methods": {
+    "random": {
+     "N": 15,
+     "sum_front": 11,
+     "sum_back": 6,
+     "mean_front": 0.7333333333333333,
+     "mean_back": 0.4,
+     "mean_total": 1.1333333333333333,
+     "p_front": 0.8619342599842024,
+     "p_back": 0.6086468212500428,
+     "p_total": 0.6658464511132921,
+     "cost": 30,
+     "prize_won": 10,
+     "tickets_with_prize": 2,
+     "prize_by_tier": {
+      "7": 2
+     },
+     "ci95_halfwidth_null": 0.4505844447491183,
+     "p_total_holm_16_tests": 1.0
+    },
+    "hot": {
+     "N": 15,
+     "sum_front": 8,
+     "sum_back": 6,
+     "mean_front": 0.5333333333333333,
+     "mean_back": 0.4,
+     "mean_total": 0.9333333333333333,
+     "p_front": 0.38508316312617336,
+     "p_back": 0.6086468212500428,
+     "p_total": 0.7715103190867159,
+     "cost": 30,
+     "prize_won": 5,
+     "tickets_with_prize": 1,
+     "prize_by_tier": {
+      "7": 1
+     },
+     "ci95_halfwidth_null": 0.4505844447491183,
+     "p_total_holm_16_tests": 1.0
+    },
+    "cold": {
+     "N": 15,
+     "sum_front": 20,
+     "sum_back": 8,
+     "mean_front": 1.3333333333333333,
+     "mean_back": 0.5333333333333333,
+     "mean_total": 1.8666666666666667,
+     "p_front": 0.0024022304091877123,
+     "p_back": 0.12738690955578844,
+     "p_total": 0.0007790229621100537,
+     "cost": 30,
+     "prize_won": 40,
+     "tickets_with_prize": 4,
+     "prize_by_tier": {
+      "6": 2,
+      "7": 2
+     },
+     "ci95_halfwidth_null": 0.4505844447491183,
+     "p_total_holm_16_tests": 0.01246436739376086
+    },
+    "chart": {
+     "N": 15,
+     "sum_front": 10,
+     "sum_back": 8,
+     "mean_front": 0.6666666666666666,
+     "mean_back": 0.5333333333333333,
+     "mean_total": 1.2,
+     "p_front": 1.0,
+     "p_back": 0.12738690955578844,
+     "p_total": 0.47200296725194113,
+     "cost": 30,
+     "prize_won": 0,
+     "tickets_with_prize": 0,
+     "prize_by_tier": {},
+     "ci95_halfwidth_null": 0.4505844447491183,
+     "p_total_holm_16_tests": 1.0
+    },
+    "markov": {
+     "N": 15,
+     "sum_front": 7,
+     "sum_back": 5,
+     "mean_front": 0.4666666666666667,
+     "mean_back": 0.3333333333333333,
+     "mean_total": 0.8,
+     "p_front": 0.22160063248894038,
+     "p_back": 0.9999999999999992,
+     "p_total": 0.3131469325193438,
+     "cost": 30,
+     "prize_won": 5,
+     "tickets_with_prize": 1,
+     "prize_by_tier": {
+      "7": 1
+     },
+     "ci95_halfwidth_null": 0.4505844447491183,
+     "p_total_holm_16_tests": 1.0
+    },
+    "bayes": {
+     "N": 15,
+     "sum_front": 9,
+     "sum_back": 5,
+     "mean_front": 0.6,
+     "mean_back": 0.3333333333333333,
+     "mean_total": 0.9333333333333333,
+     "p_front": 0.724778029413266,
+     "p_back": 0.9999999999999992,
+     "p_total": 0.7715103190867159,
+     "cost": 30,
+     "prize_won": 10,
+     "tickets_with_prize": 2,
+     "prize_by_tier": {
+      "7": 2
+     },
+     "ci95_halfwidth_null": 0.4505844447491183,
+     "p_total_holm_16_tests": 1.0
+    },
+    "ml": {
+     "N": 15,
+     "sum_front": 11,
+     "sum_back": 6,
+     "mean_front": 0.7333333333333333,
+     "mean_back": 0.4,
+     "mean_total": 1.1333333333333333,
+     "p_front": 0.8619342599842024,
+     "p_back": 0.6086468212500428,
+     "p_total": 0.6658464511132921,
+     "cost": 30,
+     "prize_won": 12,
+     "tickets_with_prize": 2,
+     "prize_by_tier": {
+      "7": 2
+     },
+     "ci95_halfwidth_null": 0.4505844447491183,
+     "p_total_holm_16_tests": 1.0
+    },
+    "vote7": {
+     "N": 13,
+     "sum_front": 8,
+     "sum_back": 6,
+     "mean_front": 0.6153846153846154,
+     "mean_back": 0.46153846153846156,
+     "mean_total": 1.0769230769230769,
+     "p_front": 0.7095643047967095,
+     "p_back": 0.4051614902308277,
+     "p_total": 0.8767523646290323,
+     "cost": 26,
+     "prize_won": 0,
+     "tickets_with_prize": 0,
+     "prize_by_tier": {},
+     "ci95_halfwidth_null": 0.48400533434346404,
+     "p_total_holm_16_tests": 1.0
+    }
+   },
+   "expected_fixed_prize_per_ticket": {
+    "low_table": 0.5549596204784233,
+    "high_table": 0.7452558402726593,
+    "cost": 2
+   },
+   "monte_carlo_max_statistic": {
+    "K": 200000,
+    "z_obs": {
+     "random": 0.373,
+     "hot": -0.497,
+     "cold": 3.563,
+     "chart": 0.663,
+     "markov": -1.077,
+     "bayes": -0.497,
+     "ml": 0.373,
+     "vote7": 0.119
+    },
+    "best_method": "cold",
+    "p_best_method_beats_chance": 0.004795,
+    "p_worst_method_below_chance": 0.73738
+   }
+  }
+ },
+ "scored_draws": {
+  "A": 15,
+  "B": 15
+ },
+ "total_tickets": 237,
+ "tickets_per_game": {
+  "A": 119,
+  "B": 118
+ },
+ "min_lead_hours_before_cutoff": "2.78",
+ "overall": {
+  "cost": 474,
+  "prize_won": 112,
+  "net": -362,
+  "return_ratio": 0.23628691983122363,
+  "tickets_with_prize": 18
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "chain_entries": 70,
+ "chain_problems": [],
+ "files_with_ots_proof": 40,
+ "ots_status_counts": {
+  "verified": 40
+ },
+ "ots_note": "Status produced by the project's own verification script; not independently verified by a third party.",
+ "min_hours_between_chain_entry_and_cutoff": 2.78,
+ "vote_ensemble_recomputed": "27/27 archived ensemble tickets reproduced from the seven voter tickets and the seeded tie-break",
+ "score_recomputation_mismatches": []
+}
