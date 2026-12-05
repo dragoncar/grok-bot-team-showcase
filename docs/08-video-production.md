@@ -20,4 +20,11 @@ Durations and frame counts come from `ffprobe` on the master files. One workplac
 
 ## Finished-film samples
 
-Finished videos for this page are not in the showcase yet. They will be added here when a finished master is ready. Until then, this section is a placeholder: no preview clip and no stills from unfinished episodes.
+**Deep-dive episode 1 (load-bearing structure of flip-flops), finished master, 60 s excerpt.**
+
+This is the only clean finished excerpt in the showcase. Other finished episodes contain personal details and are not shown. A workplace-story animation is still unfinished and is also not shown.
+
+- **Title:** How a Flip-Flop Carries a Person's Weight
+- **Clip:** [media/flipflop-structure-clip.mp4](../media/flipflop-structure-clip.mp4) — 60.000 s, 1080×1920, about 15.3 MB. An ffmpeg cut of 173.00–233.00 s from the approved v5.2 finished master (the master itself is 277.800 s / 4 min 37.80 s).
+- **Dates:** the finished-master copy last modified 2026-11-25 14:11 UTC (06:11 PT); published 2026-12-04 04:00 PT.
+- **Tools and pipeline:** a code-driven “motion-whiteboard” vertical explainer, produced by the video-producer agent. This excerpt is the four-station research block: hook → 01 overview → 02 structure → 03 teardown → start of 04 comparison. Burned-in captions follow the approved 2026-11-24 oral script for that block. The research-block voice on the approved master follows that script’s rule: cloned-voice delivery, not sped up in post. The exact TTS vendor used in the v5.2 master was not independently verified in this pass; the renderer binary was not re-opened.

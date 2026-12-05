@@ -29,7 +29,7 @@ This replaces an earlier pass that counted 25 repos and 3,617 non-merge commits 
 
 ![All repositories](../images/repo-overview.png)
 
-The two weekly charts and the repository-overview image are trend pictures from an earlier all-branch pass. Use them to see *when* work happened, not as a second grand total.
+The two weekly charts are trend pictures from an earlier all-branch pass. Use them to see *when* work happened, not as a second grand total. The repository-overview image and [data/per-repo-stats.csv](../data/per-repo-stats.csv) use the same work-commit method as the headline totals, with English project names (internal repository identifiers are omitted).
 
 ## The writing platform, in two counts
 
@@ -65,4 +65,4 @@ Of the 1,068 merged pull requests, 841 are in the writing-app repo. Git cannot p
 ## How to read the rest
 
 - The owner directs the work; gates and tests decide what merges.
-- Dates in the older per-repo CSV under [data/](../data/) follow the retired method; treat that folder as supporting detail for the charts, not as a competing total.
+- Dates in [data/per-repo-stats.csv](../data/per-repo-stats.csv) are Pacific Time, matching the 2026-12-04 work-commit pass. [data/commits-per-week.csv](../data/commits-per-week.csv) supports the weekly charts only and is not a second total.

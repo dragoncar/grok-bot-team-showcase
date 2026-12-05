@@ -1,26 +1,27 @@
-repo,commits,active_days_utc,first_commit_utc,last_commit_utc,code_lines_added,code_lines_deleted
-cat2,2221,26,2026-10-21,2026-11-21,1082573,86163
-cat-platform,342,5,2026-10-18,2026-11-03,228219,6968
-bots-memory,246,27,2026-10-22,2026-12-04,3350,8
-tanjibuding-zhuanzheng,149,6,2026-11-28,2026-12-04,,
-cat2-Next,144,2,2026-11-23,2026-11-24,3376,40
-AbuKit,109,4,2026-11-26,2026-12-02,12705,885
-lottery-anti-prediction,95,36,2026-10-31,2026-12-05,471584,102
-team-learning,40,11,2026-10-20,2026-12-04,0,0
-longdesk,37,7,2026-10-20,2026-11-01,8395,2559
-jimu-calc,31,1,2026-10-31,2026-10-31,61299,216
-abu-projects,30,5,2026-10-30,2026-11-13,339696,2
-AI_SKILL,29,3,2026-11-26,2026-11-29,80732,23
-tando-app,28,2,2026-10-25,2026-10-26,8824,47
-tando-test,25,3,2026-10-30,2026-11-19,99084,14
-shipping_calc,24,6,2026-08-24,2026-09-29,24539,15719
-tando-kb,13,1,2026-10-25,2026-10-25,1053,0
-butterfly-effect,12,3,2026-12-01,2026-12-04,0,0
-dog_theater,10,1,2026-10-01,2026-10-01,3681,80
-sched,10,2,2026-09-29,2026-09-30,1894,33
-abu-metrics,8,1,2026-12-03,2026-12-03,6451,102
-hongloumeng_Crab,4,2,2026-10-04,2026-10-05,2742,707
-tanji-buding-review,4,1,2026-11-23,2026-11-23,0,0
-cat-testbooks,3,1,2026-10-20,2026-10-20,0,0
-hongloumeng_Fun,2,1,2026-10-04,2026-10-04,1155,0
-guiji-tools,1,1,2026-10-24,2026-10-24,16014,0
+project,work_commits,all_ref_commits,merged_prs,active_days_pt,first_commit_pt,last_commit_pt,code_lines_added,code_lines_deleted,visibility
+This showcase,3,3,0,1,2026-12-04,2026-12-04,112,0,Private
+Pre-registered study,95,95,0,35,2026-10-31,2026-12-04,471584,102,Private
+Shared memory repo,246,248,1,33,2026-10-21,2026-12-04,3350,8,Private
+Video production workspace,150,161,0,7,2026-11-27,2026-12-04,117928,1596,Private
+Team learning notes,40,40,0,11,2026-10-20,2026-12-04,0,0,Private
+Experimental notebook,12,12,0,2,2026-12-01,2026-12-03,0,0,Private
+Video metrics,8,8,0,1,2026-12-03,2026-12-03,6504,132,Private
+Video review tool,109,116,0,3,2026-11-26,2026-12-01,12796,891,Private
+Skills library,29,29,0,3,2026-11-26,2026-11-29,80732,23,Private
+Writing platform (next-gen),144,144,0,2,2026-11-22,2026-11-23,3434,40,Private
+Video review notes,4,4,0,1,2026-11-22,2026-11-22,0,0,Private
+Writing platform,2405,3449,841,25,2026-10-20,2026-11-20,974708,81045,Private
+Science lesson lab,25,25,0,4,2026-10-29,2026-11-19,99084,14,Private
+Video production sources,30,30,0,6,2026-10-30,2026-11-12,339721,2,Private
+Writing platform (predecessor),342,595,196,5,2026-10-17,2026-11-03,228355,6968,Private
+Team dashboard,29,38,10,6,2026-10-20,2026-11-01,5676,1593,Private
+Calculator prototype,31,48,17,1,2026-10-31,2026-10-31,61299,216,Private
+Science app docs,28,30,2,2,2026-10-24,2026-10-25,8824,47,Private
+Science knowledge base,13,14,1,2,2026-10-24,2026-10-25,1053,0,Private
+Small web tools,1,1,0,1,2026-10-24,2026-10-24,16004,0,Private
+Writing-platform test books,3,3,0,1,2026-10-20,2026-10-20,0,0,Private
+Fiction experiment A,4,4,0,1,2026-10-04,2026-10-04,2742,707,Private
+Fiction experiment B,2,2,0,1,2026-10-04,2026-10-04,1155,0,Private
+Character-theater prototype,10,10,0,1,2026-10-01,2026-10-01,3681,80,Private
+Scheduler prototype,10,10,0,1,2026-09-29,2026-09-29,1894,33,Private
+Public calculator,24,24,0,6,2026-08-24,2026-09-29,24539,15719,Public

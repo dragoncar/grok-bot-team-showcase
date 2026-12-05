@@ -25,16 +25,7 @@ $$
 =\frac{k^2(n-k)}{n^2}\Bigl(1-\frac{k-1}{n-1}\Bigr)=\frac{k^2\,(n-k)^2}{n^2\,(n-1)}.
 $$
 
-**Numbers used.**
-
-| Pool | $n$ | $k$ | $\mathbb E[M]$ | $\operatorname{Var}(M)$ |
-|---|---|---|---|---|
-| Game A front | 33 | 6 | $36/33=1.0909$ | $0.7531$ |
-| Game A back | 16 | 1 | $1/16=0.0625$ | $0.0586$ |
-| Game B front | 35 | 5 | $25/35=0.7143$ | $0.5402$ |
-| Game B back | 12 | 2 | $4/12=0.3333$ | $0.2525$ |
-
-Front and back pools are drawn separately, so total matches $T=M_{\text{front}}+M_{\text{back}}$ has mean $\sum\mathbb E$ and variance $\sum\operatorname{Var}$: $\mathbb E[T]=1.153$, $\operatorname{sd}(T)=0.901$ (A); $\mathbb E[T]=1.048$, $\operatorname{sd}(T)=0.890$ (B).
+**Numbers used.** Official pool sizes $n$ are withheld so the two real games cannot be fingerprinted. Game A is a 6-of-$N$ draw plus a bonus number; Game B is a 5-of-$N$ draw plus two bonus numbers. Front and back pools are drawn separately, so total matches $T=M_{\text{front}}+M_{\text{back}}$ have mean $\sum\mathbb E$ and variance $\sum\operatorname{Var}$. Exact numerical expectations and the official prize table are not published. p-values in `results.json` come from a private analysis that used those withheld parameters and cannot be recomputed from the public package.
 
 ## 2. Test for one method over $N$ draws
 

@@ -10,7 +10,7 @@ This page has two parts: a git-derived timeline of the main projects, and the wo
 |---|---|---|---:|---:|---|
 | Fiction writing platform | 2026-10-17 | 2026-11-23 | 2,405 + 342 + 144 | 25 + 5 + 2 | Predecessor build from 2026-10-17. Main repo: **1,769** commits on `dev`, 2,405 work commits, 3,449 on all refs. Contracts and gates frozen early. Engineering-foundation docs around 2026-11-02. A 0.2 line merged to `main` in late November. Next-generation design spike 2026-11-22 to 2026-11-23. |
 | Interactive science pages | 2026-10-24 | 2026-11-19 | 25 + 28 + 13 | 4 + 2 + 2 | Requirements, knowledge-base spec and a sample knowledge base (2026-10-25 to 2026-10-26). Most playable lesson pages landed 2026-10-30 to 2026-10-31. Last lab/design-system commit in this window: 2026-11-19. |
-| Video production pipeline | 2026-10-30 | 2026-12-04 | 30 + 150 + 4 | 6 + 7 + 1 | Production sources and early episode work from late October. A later production burst into early December. Unfinished episode previews are not shown in this showcase. |
+| Video production pipeline | 2026-10-30 | 2026-12-04 | 30 + 150 + 4 | 6 + 7 + 1 | Production sources and early episode work from late October. A later production burst into early December. A 60 s excerpt from one finished explainer is in [docs/08](08-video-production.md); other episodes are not shown. |
 | Video review / approval tool | 2026-11-26 | 2026-12-01 | 109 | 3 | Product baseline and branding first; then packaging and a desktop daily-use path. |
 | Skills library | 2026-11-26 | 2026-11-29 | 29 | 3 | Library created and filled in a short burst (28 skill folders plus an archive). |
 | Shared memory repo | 2026-10-21 | 2026-12-04 | 246 | 33 | Started mid-to-late October. Weekly backup tags. Still active. |

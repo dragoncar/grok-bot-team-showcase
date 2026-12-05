@@ -17,7 +17,7 @@ A personal team of **11 specialized Grok Bot agents**, run by one person (GitHub
 | Interactive 3D science pages | [docs/04-interactive-science-pages.md](docs/04-interactive-science-pages.md) |
 | Reusable skills the team wrote (with a runnable check) | [docs/05-skills.md](docs/05-skills.md), [skills/](skills/) |
 | Small web tools | [docs/06-mini-tools.md](docs/06-mini-tools.md) |
-| Video production pipeline (finished-film samples pending) | [docs/08-video-production.md](docs/08-video-production.md) |
+| Video production pipeline (one 60 s finished excerpt) | [docs/08-video-production.md](docs/08-video-production.md) |
 | Character animation: pipeline and a 6 s pilot sample (no finished episodes yet) | [docs/07-animation.md](docs/07-animation.md) |
 | **Proof of sustained work** (commits, repos, charts) | [docs/09-contribution-evidence.md](docs/09-contribution-evidence.md) |
 | Open-source roadmap (MIT, timing TBD) | [docs/10-roadmap.md](docs/10-roadmap.md), [LICENSE](LICENSE) |
