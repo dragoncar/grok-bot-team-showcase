@@ -28,4 +28,8 @@ Cartoon characters only (an intern and a robot assistant). Chinese on-screen tex
 |---|---|---|
 | ![desk](../images/video-ep01-still-1-desk.png) | ![workflow](../images/video-ep01-still-2-workflow.png) | ![card](../images/video-ep01-still-3-authorization-card.png) |
 
+## 29-second clip
+
+[media/ep01-v2-preview-clip.mp4](../media/ep01-v2-preview-clip.mp4): a 29 s excerpt of the episode 1 version 2 preview (960x540, 2.1 MB). A cartoon operator at a desk hands a task to a small helper bot ("Where is the material?"), the helper sorts a product spreadsheet, and an authorization card limits what it may touch. Captions are in Chinese.
+
 The card reads: read only the named pages, write only the named files, never change products, orders, or send messages. It is the same scope-limiting rule the agents follow in real work (see [01](01-team-and-coordination.md)).

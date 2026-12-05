@@ -1,20 +1,27 @@
 # 4. Interactive science pages
 
-A set of single-file, offline web pages that teach one science idea each through a live 3D scene plus short "levels". They are prototypes for an interactive science-learning web app (see below). Each page is self-contained HTML with an embedded 3D engine and runs from a double-click.
+A set of single-file, offline web pages that teach one science idea each through a live 3D scene plus short "levels". Each page is self-contained HTML with a bundled 3D engine (Three.js r160) and runs from a double-click, no network. They are the playable part of an interactive science-learning web app (design below). The source repos are private; this page shows screenshots and verified numbers.
 
-Pages built so far (several versions each, about 30 prototype folders in a lab repo): simple electric circuit, pendulum, solid shapes, seasons, contour lines, cube net.
+Pages finished so far: **pendulum, contour maps, why we have seasons, simple circuits**, plus 3D solids and orthographic views (several versions of each; about 30 prototype folders in the lab repo).
 
-Shared features:
+What they share:
 
-- Eight or so short levels per page, each with one reading panel and a "why" box.
-- Live readouts computed from the equations (not canned animations); values the page calculates are marked as calculated.
-- Light, dark, and follow-system themes; a presentation mode for screen recording.
-- Chinese, English, and bilingual display toggle.
-- A small chart window (for example pendulum angle over time).
+- One design system: idea and "why it works" on the left, 3D scene on the right, a readings-and-controls strip that belongs to the scene.
+- Eight levels (six for seasons) per page, walking from first idea to everyday use to a free lab.
+- Live readouts computed from the equations, marked as *calculated* (for example the pendulum integrates the real equation with RK4 at 1/240 s steps, with no small-angle shortcut; the circuit page re-solves the circuit from the parts actually connected).
+- Chinese, English, and bilingual display; System, Day, and Night themes; a recording mode for screen capture.
+- Linked inset views (angle chart, top-down map, schematic) that read the same state as the 3D scene.
+- Offline: textures and terrain are embedded (real elevation data for the contour page, public-domain Earth imagery for seasons).
 
-| Simple circuit | Pendulum | Solid shapes |
-|---|---|---|
-| ![circuit](../images/science-simple-circuit.png) | ![pendulum](../images/science-pendulum.png) | ![solids](../images/science-solids.png) |
+Author-reported automated test counts per page: pendulum 876/876, contour maps 138/138, seasons 320/320, simple circuits 1,491/1,491 (end-to-end, live-interaction, visual, and theme tests).
+
+| Pendulum | Simple circuits |
+|---|---|
+| ![pendulum](../images/science-en-pendulum.png) | ![circuits](../images/science-en-circuits.png) |
+
+| Contour maps (real terrain, live shoreline) | 3D solids (Chinese UI) |
+|---|---|
+| ![contour](../images/science-en-contour.png) | ![solids](../images/science-solids.png) |
 
 ## The app design behind the pages
 
@@ -24,6 +31,4 @@ Shared features:
 - **Prerequisites must be learned first;** progress is mastery-based, with spaced review.
 - A sample knowledge base (binary numbers: 20 points, 4 interactive widgets) and a command-line validator exist.
 
-Status: requirements, spec, sample knowledge base, and the first development brief are written; the lab pages above are the playable part. (Source repos are private.)
-
-> More pages from the interactive-learning agent may be added here. (Placeholder: pending material.)
+Status: requirements, spec, sample knowledge base, and the first development brief are written; the pages above are the playable part.

@@ -1,4 +1,8 @@
-# 3. Desktop writing platform ("cat2")
+# 3. Engineering
+
+The engineering work is the largest part of this account's history: **2,221 + 342 + 144 commits** in the desktop writing app and its predecessor and next-generation repos alone, plus a production-tooling repo (109 commits) and a research experiment repo (95 commits over 36 active days). Almost all of it was written by AI agents, led by a dedicated senior-engineer agent, under a contract-and-gate discipline. The sections below show the main product and the habits behind it.
+
+## 3.1 Desktop writing platform ("cat2")
 
 A desktop application for long-form fiction writing, built almost entirely by agents. The repo is private; this page describes the engineering and shows UI screenshots.
 
