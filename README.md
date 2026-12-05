@@ -1,5 +1,5 @@
 > **Time-limited public showcase. Available for 3 days only.**
-> **Available until: <DATE> (UTC)**
+> **Available until: 2026-12-08 04:00 (UTC)**
 
 # Grok Bot team showcase
 
